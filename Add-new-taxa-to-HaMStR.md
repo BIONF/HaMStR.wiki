@@ -6,6 +6,8 @@ To add a new taxon to HaMStR, you need to follow its naming schema ([Species acr
 
 We simplify this process by providing 2 python scripts `bin/addTaxonHamstr.py` and `bin/addTaxaHamstr.py`.
 
+*Note: before using, please read [the More section](#more).*
+
 # Adding a single taxon
 
 For this, you can use the `bin/addTaxonHamstr.py` script: 
