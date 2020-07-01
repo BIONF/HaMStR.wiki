@@ -19,6 +19,24 @@ It will add a new folder named `abbr_tax_name@tax_id@1` and the corresponding co
 
 The header of new FASTA sequence, i.e. the sequence ID, will be the first word of the original FASTA sequence. Everything after the first whitespace will be removed. If the first word is duplicated between different sequences, an increasing index will be added to make sure that the sequence IDs of the new FASTA file are unique.
 
+Example, a before fasta file:
+```
+>EXR66326.1 biofilm-associated domain protein, partial [Acinetobacter baumannii 339786]
+MTGEGPVAIHAEAVDAQGNVDVADADVTLTIDTTPQDLITAITVPEDLNGDGILNAAELGTDGSFNAQVALGPDAVDGTV
+>EXR66351.1 hypothetical protein J700_4015, partial [Acinetobacter baumannii 339786]
+NRRLLITTQPTATDSNYKTPIYINAPNGELYFANQDETSVSSVVFKRVIGATAANAPYVASDSWTKKIRKWNTYNHEVSK
+...
+```
+
+and after (this is how your new sequence data will look like):
+```
+>EXR66326.1
+MTGEGPVAIHAEAVDAQGNVDVADADVTLTIDTTPQDLITAITVPEDLNGDGILNAAELGTDGSFNAQVALGPDAVDGTV
+>EXR66351.1
+NRRLLITTQPTATDSNYKTPIYINAPNGELYFANQDETSVSSVVFKRVIGATAANAPYVASDSWTKKIRKWNTYNHEVSK
+...
+```
+
 # Adding a list of taxa
 
 In most of the cases, you would need to add more than one taxon into HaMStR. For this purpose, the `bin/addTaxonHamstr.py` script can be used:
