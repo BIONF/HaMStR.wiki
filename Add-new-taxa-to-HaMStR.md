@@ -58,7 +58,7 @@ These python dependencies need to be installed (using `python3 -m pip install li
 
 These tools are also required:
 * makeblastdb
-* greedyFAS v ≥ 1.1.1
+* greedyFAS (recommend version ≥ 1.1.1)
 
 For more info about the 2 python scripts, please read their help menu:
 ```
