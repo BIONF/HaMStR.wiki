@@ -73,6 +73,7 @@ Please remove them from the mapping file or use different Name/ID/Version!
 These python dependencies need to be installed (using `python3 -m pip install library_name`):
 * biopython
 * ete3
+* six
 
 These tools are also required:
 * makeblastdb
