@@ -55,7 +55,7 @@ filename3	4932	my_fungi
 ...
 ```
 
-The header line (started with #) is a Must. The value of the last 2 columns (abbr. taxon name and genome version) are, however, optional. If you want to specify a new version for a genome, you need to define also the abbr. taxon name, so that the genome version is always at the 4th column in the mapping file.
+The header line (started with #) is a Must. The values of the last 2 columns (abbr. taxon name and genome version) are, however, optional. If you want to specify a new version for a genome, you need to define also the abbr. taxon name, so that the genome version is always at the 4th column in the mapping file.
 
 If the abbr. taxon name is not given, it will be automatically suggested from the NCBI taxon name of the corresponding ID (e.g. abbr. taxon name for *Homo sapiens* will be *HOMSA*). If the given ID is not existing in NCBI taxonomy database, the abbr. taxon name will be `UNK+taxid` (e.g. *UNK12345678*). 
 
