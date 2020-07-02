@@ -12,10 +12,12 @@ We simplify this process by providing 2 python scripts `bin/addTaxonHamstr.py` a
 
 For this, you can use the `bin/addTaxonHamstr.py` script: 
 ```
-python3 bin/addTaxonHamstr.py -f your_genome.fa -n abbr_tax_name -I tax_id -o /path/to/your/HaMStR -c
+python3 bin/addTaxonHamstr.py -f your_genome.fa -i tax_id -o /path/to/your/HaMStR -c [-n abbr_tax_name]
 ```
 
-It will add a new folder named `abbr_tax_name@tax_id@1` and the corresponding content into **genome_dir** and **blast_dir** , as well as a annotation `abbr_tax_name@tax_id@1.json` file to **weight_dir**. 
+If the abbr. taxon name is not given using the option `-n abbt_tax_name`, it will be automatically suggested from the NCBI taxon name of the corresponding ID (e.g. abbr. taxon name for *Homo sapiens* will be *HOMSA*). If the given ID is not existing in NCBI taxonomy database, the abbr. taxon name will be `UNK+taxid` (e.g. *UNK12345678*).
+
+The script will add a new folder named `abbr_tax_name@tax_id@1` and the corresponding content into **genome_dir** and **blast_dir** , as well as a annotation `abbr_tax_name@tax_id@1.json` file to **weight_dir**. 
 
 The header of new FASTA sequence, i.e. the sequence ID, will be the first word of the original FASTA sequence. Everything after the first whitespace will be removed. If the first word is duplicated between different sequences, an increasing index will be added to make sure that the sequence IDs of the new FASTA file are unique.
 
