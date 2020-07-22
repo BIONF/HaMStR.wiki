@@ -7,7 +7,7 @@ The same as the standalone version, you still need a **genome_dir(\*)** folder, 
 
 *(\*) Hint: If you find **genome_dir**, **blast_dir** and **weight_dir** sound not good, you can rename them to anything you want :-)*
 
-We prepare also the ready-to-use data for some taxa. Please make use of them before waisting time for creating them again.
+We prepare also the ready-to-use data for *some* taxa. Please make use of them before waisting time for creating them again.
 
 # Usage
 The usage of the central version of *HaMStR-oneSeq* is not much different than the standalone version, you just **need** to specify these options to your own directories:
