@@ -1,3 +1,3 @@
-Welcome to the HaMStR wiki!
+Welcome to the HaMStR-oneSeq wiki!
 
-Hallo world!
+Hope that you can find some useful information here ================>
