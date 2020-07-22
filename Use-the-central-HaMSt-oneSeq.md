@@ -16,4 +16,4 @@ The usage of the central version of *HaMStR-oneSeq* is not much different than t
 - `-weightpath=/path/to/your/weight_dir`
 - `-output=/path/to/your/output_directory`
 
-Otherwise, HaMStR-oneSeq will use the default directories, which is located within the installed HaMStR folder.
+Otherwise, *HaMStR-oneSeq* will use the default directories, which are located within the installed HaMStR folder.
