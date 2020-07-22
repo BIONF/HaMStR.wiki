@@ -1,5 +1,6 @@
 *(Currently only available for internal use!)*
 
+# Prerequisite
 We provide a central installation of _HaMStR-oneSeq_ that you can directly use with your data. To use this, you must however have all the dependencies ready on your computer. You can install these libraries/tools using the script `HaMStR/install_lib.sh`.
 
 The same as the standalone version, you still need a **genome_dir(\*)** folder, where all of your taxa of interest should be found, a **blast_dir(\*)** folder, where the blast DBs of taxa that should be included in the core sets are stored, as well as a **weight_dir(\*)** folder, where the annotation of all taxa in **genome_dir** and **blast_dir** are present in case you want to use *FAS* with *HaMStR-oneSeq*. These data must also follow the format of _HaMStR-oneSeq_. The easiest way to create the data from your genome files is using our scripts `HaMStR/bin/addTaxonHamstr.py` or `HaMStR/bin/addTaxonHamstr.py` using [this instruction](https://github.com/BIONF/HaMStR/wiki/Add-new-taxa-to-HaMStR). 
@@ -8,7 +9,8 @@ The same as the standalone version, you still need a **genome_dir(\*)** folder, 
 
 We prepare also the ready-to-use data for some taxa. Please make use of them before waisting time for creating them again.
 
-The usage of the central version of *HaMStR-oneSeq* is not much different than the standalone version, you just need to specify these options to your own directories:
+# Usage
+The usage of the central version of *HaMStR-oneSeq* is not much different than the standalone version, you just **need** to specify these options to your own directories:
 
 - `-hmmpath=/path/to/your/core_orthologs`
 - `-searchpath=/path/to/your/genome_dir`
@@ -17,3 +19,14 @@ The usage of the central version of *HaMStR-oneSeq* is not much different than t
 - `-output=/path/to/your/output_directory`
 
 Otherwise, *HaMStR-oneSeq* will use the default directories, which are located within the installed HaMStR folder.
+
+For example:
+```
+perl /path/to/central/oneSeq -seqFile=/path/to/mySeq.fa -seqName=test -refspec=HUMAN@9606@3 -blastpath=./blast_dir/ -searchpath=./genome_dir/ -weightpath=./weight_dir/ -hmmpath=./core_orthologs/ -outpath=./ -minDist=genus -maxDist=kingdom -coreOrth=5 -cpu=8 
+```
+where **blast_dir**, **genome_dir**, **weight_dir** are found in the current directory `./`. The core ortholog called *test* will be saved in the current directory under `core_orthologs/test/` folder. The final *HaMStR-oneSeq* output will be generated within `./test/` folder.
+
+To learn about all available options of HaMStR-oneSeq, please use this command:
+```
+perl /path/to/central/oneSeq -h
+```
