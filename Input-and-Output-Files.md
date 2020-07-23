@@ -16,7 +16,7 @@ Beside the given input file, for each taxon that is included in your study *HaMS
 
 _**NOTE**: you can rename **genome_dir**, **blast_dir** and **weight_dir** to anything as well as place them anywhere you want._
 
-_**NOTE 2**: we recommend you should [check your own data for their validity]() before running HaMStR._
+_**NOTE 2**: we recommend you should [check your own data for their validity](https://github.com/BIONF/HaMStR/wiki/Check-data-validity) before running HaMStR._
 
 # Input file
 
