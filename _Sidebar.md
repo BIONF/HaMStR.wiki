@@ -11,4 +11,10 @@
 **[[Add new taxa to HaMStR]]**
 
 # Others
+**[[Use-cases]]**
+
 **[[Dependencies]]**
+
+**[[Input and output files]]**
+
+**[[FAQ]]**
