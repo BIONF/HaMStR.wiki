@@ -11,6 +11,6 @@ In this wiki, you will find how to
 * [Add new taxa to HaMStR-oneSeq](https://github.com/BIONF/HaMStR/wiki/Add-new-taxa-to-HaMStR)
 * [Check the validity of your data]() for running *HaMStR-oneSeq*
 
-Besides, we provide also detailed information of the [input and output files](), some [specific use-cases]() of *HaMStR-oneSeq* and a [FAQ]() section.
+Besides, we provide also detailed information of the [input and output files](https://github.com/BIONF/HaMStR/wiki/Input-and-Output-Files), some [specific use-cases]() of *HaMStR-oneSeq* and a [FAQ]() section.
 
 If this wiki cannot help you with your issue, please contact us! We are very happy to hear from your ;)
