@@ -10,6 +10,8 @@
 
 **[[Add new taxa to HaMStR]]**
 
+**[[Check data validity]]**
+
 # Others
 **[[Use-cases]]**
 
