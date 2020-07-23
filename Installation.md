@@ -2,7 +2,6 @@
 * [Basic system tools requirement](#basic-system-tools-requirement)
 * [Install with Anaconda](#install-using-anaconda)
 * [Install in Ubuntu/MacOS](#install-in-ubuntu/macOS)
-* [FAQ](#faq)
 
 # Basic system tools requirement
 You need to have `wget`, `grep` and `sed` (or `gsed` for **MacOS**) to install HaMStR. So please install them if they are missing. For MacOS users, we recommend using [Homebrew](https://brew.sh) to install those command line tools.
@@ -47,8 +46,3 @@ cd HaMStR
 *You should have the sudo password ready, otherwise some missing dependencies cannot be installed. See [dependency list](https://github.com/BIONF/HaMStR/wiki/Dependencies) for more info. If you do not have root privileges, ask your admin to [install those dependencies](https://github.com/BIONF/HaMStR/wiki/Dependencies) using the `install_lib.sh` script.*
 
 After the setup run successfully, you can start using HaMStR (in some cases you should restart the terminal).
-
-# FAQ
-### 1. How to debug the installation
-
-For debugging the installation, please create a log file by running the setup as e.g. `bin/setup.sh | tee log.txt` for Linux/MacOS or `setup_hamstr | tee log.txt` for Anaconda and send us that log file, so that we can trouble shoot the issues. Most of the problems can be solved by just re-running the setup.
