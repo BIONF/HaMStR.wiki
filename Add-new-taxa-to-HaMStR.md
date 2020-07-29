@@ -10,14 +10,14 @@ We simplify this process by providing 2 python scripts `bin/addTaxonHamstr.py` a
 
 # Adding a single taxon
 
-For this, you can use the `bin/addTaxonHamstr.py` script: 
+For this, you can use the `addTaxon1s` function: 
 ```
-python3 bin/addTaxonHamstr.py -f your_genome.fa -i tax_id -o /path/to/your/HaMStR -c [-n abbr_tax_name]
+addTaxon1s -f your_genome.fa -i tax_id -o /output/directory -c [-n abbr_tax_name]
 ```
 
 If the abbr. taxon name is not given using the option `-n abbt_tax_name`, it will be automatically suggested from the NCBI taxon name of the corresponding ID (e.g. abbr. taxon name for *Homo sapiens* will be *HOMSA*). If the given ID is not existing in NCBI taxonomy database, the abbr. taxon name will be `UNK+taxid` (e.g. *UNK12345678*).
 
-The script will add a new folder named `abbr_tax_name@tax_id@1` and the corresponding content into **genome_dir** and **blast_dir** , as well as a annotation `abbr_tax_name@tax_id@1.json` file to **weight_dir**. 
+The script will add a new folder named `abbr_tax_name@tax_id@1` and the corresponding content into **genome_dir** and **blast_dir** , as well as a annotation `abbr_tax_name@tax_id@1.json` file to **weight_dir**. These 3 folders will be saved in `/output/directory`.
 
 The header of new FASTA sequence, i.e. the sequence ID, will be the first word of the original FASTA sequence. Everything after the first whitespace will be removed. If the first word is duplicated between different sequences, an increasing index will be added to make sure that the sequence IDs of the new FASTA file are unique.
 
@@ -41,10 +41,10 @@ NRRLLITTQPTATDSNYKTPIYINAPNGELYFANQDETSVSSVVFKRVIGATAANAPYVASDSWTKKIRKWNTYNHEVSK
 
 # Adding a list of taxa
 
-In most of the cases, you would need to add more than one taxon into HaMStR. For this purpose, the `bin/addTaxonHamstr.py` script can be used:
+In most of the cases, you would need to add more than one taxon into HaMStR. For this purpose, the `addTaxaHamstr` function can be used:
 
 ```
-python3 bin/addTaxaHamstr.py -i /path/to/taxa/fasta -m mapping_file -o /path/to/your/HaMStR -c
+addTaxaHamstr -i /path/to/taxa/fasta -m mapping_file -o /output/directory -c
 ```
 
 `/path/to/taxa/fasta` is a folder where the FASTA files of all new taxa can be found. `mapping_file` is a tab-delimited text file, where you provide the taxonomy IDs that stick with the FASTA files:
@@ -61,7 +61,7 @@ The header line (started with #) is a Must. The values of the last 2 columns (ab
 
 If the abbr. taxon name is not given, it will be automatically suggested from the NCBI taxon name of the corresponding ID (e.g. abbr. taxon name for *Homo sapiens* will be *HOMSA*). If the given ID is not existing in NCBI taxonomy database, the abbr. taxon name will be `UNK+taxid` (e.g. *UNK12345678*). 
 
-The script will check if the combination `abbr_tax_name@tax_id@version` already exists in **/path/to/your/HaMStR/genome_dir**, it will give an error message and it need to be solved before continuing.
+The script will check if the combination `abbr_tax_name@tax_id@version` already exists in **/output/directory/genome_dir**, it will give an error message and it need to be solved before continuing.
 
 ```
 These taxa are probably already present in /Users/vinh/bionf/HaMStR/genome_dir:
@@ -72,20 +72,13 @@ Please remove them from the mapping file or use different Name/ID/Version!
 
 # More
 
-These python dependencies need to be installed (using `python3 -m pip install library_name`):
-* biopython
-* ete3
-* six
+These functions requires *makeblastdb* for creating Blast DB for input gene sets. Please install that tool if it is missing.
 
-These tools are also required:
-* makeblastdb
-* greedyFAS (recommend version ≥ 1.1.1)
-
-For more info about the 2 python scripts, please read their help menu:
+For more info about the 2 python functions, please read their help menu:
 ```
-python3 bin/addTaxonHamstr.py -h
+addTaxon1s -h
 ```
 or
 ```
-python3 bin/addTaxaHamstr.py -h
+addTaxa1s -h
 ```
