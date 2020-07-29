@@ -22,11 +22,11 @@ Otherwise, *HaMStR-oneSeq* will use the default directories, which are located w
 
 For example:
 ```
-perl /path/to/central/oneSeq -seqFile=/path/to/mySeq.fa -seqName=test -refspec=HUMAN@9606@3 -blastpath=./blast_dir/ -searchpath=./genome_dir/ -weightpath=./weight_dir/ -hmmpath=./core_orthologs/ -outpath=./ -minDist=genus -maxDist=kingdom -coreOrth=5 -cpu=8 
+/path/to/central/oneSeq --seqFile /path/to/mySeq.fa --seqName test --refspec HUMAN@9606@3 --blastpath ./blast_dir/ --searchpath ./genome_dir/ --weightpath ./weight_dir/ --hmmpath ./core_orthologs/ --outpath ./ 
 ```
 where **blast_dir**, **genome_dir**, **weight_dir** are found in the current directory `./`. The core ortholog called *test* will be saved in the current directory under `core_orthologs/test/` folder. The final *HaMStR-oneSeq* output will be generated within `./test/` folder.
 
 To learn about all available options of HaMStR-oneSeq, please use this command:
 ```
-perl /path/to/central/oneSeq -h
+/path/to/central/oneSeq -h
 ```
