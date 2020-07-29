@@ -4,7 +4,7 @@ To add a new taxon to HaMStR, you need to follow its naming schema ([Species acr
 * blast_dir (Contains sub-directories for BLAST databases made with makeblastdb out of your proteomes)
 * weight_dir (Contains feature annotation files for each proteome)
 
-We simplify this process by providing 2 python scripts `bin/addTaxonHamstr.py` and `bin/addTaxaHamstr.py`.
+We simplify this process by providing 2 functions `addTaxon1s` and `addTaxa1s`.
 
 *Note: before using, please read [the More section](#more).*
 
