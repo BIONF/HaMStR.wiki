@@ -16,14 +16,9 @@ curl -L http://cpanmin.us | perl - --sudo App::cpanminus
 sudo cpanm perl_module_name
 ```
 
-If you do not have root privileges, ask your admin to install these dependencies using the `install_lib.sh` script.
+If you do not have root privileges, ask your admin to install these dependencies using the `setup1s --lib` function.
 
-```
-cd HaMStR
-sudo ./install_lib.sh
-```
-
-_**Note: After having all these dependencies installed, you still need to run the setup script to configure HaMStR!!!**_
+_**Note: After having all these dependencies installed, you still need to run the setup function `setup1s` to configure HaMStR!!!**_
 
 # Dependency list
 ### System tools/libraries
