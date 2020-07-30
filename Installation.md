@@ -1,6 +1,8 @@
 # Table of Contents
 * [Install the hamstr1s package](#install-the-hamstr1s-package)
 * [Setup HaMStR-oneSeq](#setup-hamstr-oneseq)
+* [Update HaMStR-oneSeq](#update-hamstr-oneseq)
+* [Uninstall HaMStR-oneSeq](#uninstall-hamstr-oneseq)
 
 *HaMStR-oneSeq* is distributed as a python package called *hamstr1s*. It is compatible with [Python ≥ v3.7](https://www.python.org/downloads/).
 
@@ -39,3 +41,22 @@ setup1s --conda
 After the setup run successfully, you can start using HaMStR.
 
 *For debugging the setup, please create a log file by running the setup as e.g. `setup1s | tee log.txt` for Linux/MacOS or `setup1s --conda | tee log.txt` for Anaconda and send us that log file, so that we can trouble shoot the issues. Most of the problems can be solved by just re-running the setup.*
+
+## Update HaMStR-oneSeq
+```
+python3 -m pip install --upgrade hamstr1s
+```
+Or
+```
+python3 -m pip install --user --upgrade hamstr1s
+```
+if you have installed *hamstr1s* with `--user` option.
+
+In most of the cases, you don't need to run `seupt1s` again. Your old data will still be available.
+
+
+## Uninstall HaMStR-oneSeq
+```
+remove1s [--data]
+```
+This command will uninstall *hamstr1s* and all the data saved within the installed `hamstr1s` directory (optional, only when `--data` option is used).
