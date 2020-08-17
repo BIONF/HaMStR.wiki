@@ -1,4 +1,4 @@
-To add a new taxon to HaMStR, you need to follow its naming schema ([Species acronym]@[NCBI ID]@[Proteome version]) and place the necessary files in the correct folders:
+To add a new taxon to _HaMStR-oneSeq_, you need to follow its naming schema ([Species acronym]@[NCBI ID]@[Proteome version]) and place the necessary files in the correct folders:
 
 * genome_dir (Contains sub-directories for proteome fasta files for each species)
 * blast_dir (Contains sub-directories for BLAST databases made with makeblastdb out of your proteomes)
