@@ -40,7 +40,7 @@ setup1s -o /output/path/for/oneSeq/data --conda
 
 [Pre-calculated data set](https://github.com/BIONF/HaMStR/wiki/Input-and-Output-Files#data-structure) of HaMStR-oneSeq will be saved in `/output/path/for/oneSeq/data`. The path to this directory will be stored within installed hamstr1s package and is required for many _hamstr1s_ functions.
 
-After the setup run successfully, you can start using HaMStR.
+After the setup run successfully, you can start using *HaMStR-oneSeq*.
 
 *For debugging the setup, please create a log file by running the setup as e.g. `setup1s | tee log.txt` for Linux/MacOS or `setup1s --conda | tee log.txt` for Anaconda and send us that log file, so that we can trouble shoot the issues. Most of the problems can be solved by just re-running the setup.*
 
