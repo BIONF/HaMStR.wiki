@@ -1,15 +1,13 @@
-HaMStR will run smoothly with the provided sample input file in `HaMStR/data/infile.fa` if everything is set correctly.
+h1s will run smoothly with the provided sample input file `infile.fa` if everything is set correctly.
 
 ```
-oneSeq --seqFile infile.fa --seqName test --refspec HUMAN@9606@3
+h1s --seqFile infile.fa --seqName test --refspec HUMAN@9606@3
 ```
 The output files with the prefix `test` will be saved at your current working directory.
 You can have an overview about the available options with the command
 ```
-oneSeq -h
+h1s -h
 ```
-
-*If you get the error message that `oneSeq command not found`, you should restart the terminal, or replace `oneSeq` by `perl bin/oneSeq`*
 
 The output consist of these text files (*note: `test` is your defined -seqName parameter*)
 1) `test.extended.fa`: a multiple FASTA file containing ortholog sequences and the query gene
