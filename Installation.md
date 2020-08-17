@@ -38,7 +38,7 @@ setup1s -o /output/path/for/oneSeq/data --conda
 
 *You should have the sudo password ready, otherwise some missing dependencies cannot be installed. See [dependency list](#dependencies) for more info. If you do not have root privileges, ask your admin to install those dependencies using `setup1s --lib` command.*
 
-[Pre-calculated data set](https://github.com/BIONF/HaMStR/wiki/Input-and-Output-Files#data-structure) of HaMStR-oneSeq will be saved in `/output/path/for/oneSeq/data`. The path to this directory will be stored within installed hamstr1s package and is required for many hamstr1s functions.
+[Pre-calculated data set](https://github.com/BIONF/HaMStR/wiki/Input-and-Output-Files#data-structure) of HaMStR-oneSeq will be saved in `/output/path/for/oneSeq/data`. The path to this directory will be stored within installed hamstr1s package and is required for many _hamstr1s_ functions.
 
 After the setup run successfully, you can start using HaMStR.
 
