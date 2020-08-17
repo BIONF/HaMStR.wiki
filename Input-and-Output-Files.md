@@ -41,7 +41,7 @@ For one seed sequence, *HaMStR-oneSeq* output consist of these text files (*note
 
 # Phylogenetic profile analysis using PhyloProfile
 
-For a rich visualisation of the provided information from the HaMStR outputs, you can plug them into the [*Phyloprofile* tool](https://github.com/BIONF/phyloprofile).
+For a rich visualisation of the provided information from the _HaMStR-oneSeq_ outputs, you can plug them into the [*Phyloprofile* tool](https://github.com/BIONF/phyloprofile).
 
 The main input file for *PhyloProfile* is `test.phyloprofile`, which contains list of all orthologous gene names and the taxonomy IDs of their taxa together with the FAS scores (if available). For analysing more information such as the FASTA sequences or the domain annotations, you can optionally input `test.extended.fa` and `test_forward.domains` (or `test_reverse.domains`) to *PhyloProfile*. 
 
