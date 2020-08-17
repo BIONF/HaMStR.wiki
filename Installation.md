@@ -61,4 +61,4 @@ In most of the cases, you don't need to run `seupt1s` again. Your old data will 
 ```
 remove1s [--data]
 ```
-This command will uninstall *hamstr1s* and all the data saved within the installed `hamstr1s` directory (optional, only when `--data` option is used).
+This command will uninstall *hamstr1s* and all the data or files saved within the installed `hamstr1s` directory (optional, only when `--data` option is used).
