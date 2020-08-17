@@ -1,6 +1,6 @@
 Welcome to the *HaMStR-oneSeq* wiki!
 
-_HaMStR-oneSeq_ is a feature-aware orthology prediction tool. For a single seed sequence, _HaMStR-oneSeq_ can find its orthologs and co-orthologs from different strains of the seed species or from distantly related taxa to draw the complete picture about the evolutionary history of the sequence of interest.
+_HaMStR-oneSeq_ is a feature-aware orthology prediction tool. For a single seed sequence, _HaMStR-oneSeq_ can find its orthologs and co-orthologs from different strains of the seed species or from distantly related taxa to draw the complete picture about the evolutionary history of the sequence of interest. _HaMStR-oneSeq_ is distributed as a python package called _h1s_. It is compatible with Python ≥ v3.7.
 
 _HaMStR-oneSeq_ integrates the prediction of orthologs and the calculation of the Feature Architecture Similarty (FAS) scores. FAS scores are computed pairwise between the query gene and it's predicted orthologous genes using [FAS tool](https://github.com/BIONF/FAS), which will be automatically installed during the setup of _h1s_ package. Combining both sequence similarity and feature architecture similarity, _HaMStR-oneSeq_ results are suitable for analysing not only the sequences themselves but also their functions throughout the evolution. 
 
