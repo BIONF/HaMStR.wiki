@@ -61,4 +61,14 @@ In most of the cases, you don't need to run `seupt1s` again. Your old data will 
 ```
 remove1s [--data]
 ```
-This command will uninstall *hamstr1s* and all the data or files saved within the installed `hamstr1s` directory (optional, only when `--data` option is used).
+This command will uninstall *h1s* and all the data or files saved within the installed `hamstr1s` directory (optional, only when `--data` option is used).
+
+If you see this warning
+```
+WARNING: Skipping h1s as it is not installed.
+```
+probably you have multiple versions of Python running on your machine. In this case, you can manually uninstall _h1s_ by using the command
+```
+pip uninstall h1s
+```
+and delete the installed folder *h1s* within your [Python library directory](https://bic-berkeley.github.io/psych-214-fall-2016/sys_path.html).
