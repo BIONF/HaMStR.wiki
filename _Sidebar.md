@@ -12,6 +12,8 @@
 
 **[[Check data validity]]**
 
+**[[Merge outputs]]**
+
 # Others
 **[[Use-cases]]**
 
