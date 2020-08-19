@@ -1,4 +1,4 @@
-To merge several HaMStR-oneSeq outputs into a single output, you can use this command
+To merge several _HaMStR-oneSeq _outputs into a single output, you can use this command
 ```
 mergeOutput1s -i /path/to/h1s/outputs/ -o OUTNAME
 ```
