@@ -51,9 +51,9 @@ addTaxaHamstr -i /path/to/taxa/fasta -m mapping_file -c [-o /output/directory]
 
 ```
 #filename	tax_id	abbr_tax_name	version
-filename1	12345678
-filename2	9606
-filename3	4932	my_fungi
+filename.faa	9606
+filename1.fa	12345678
+filename2.fasta	4932	my_fungi
 ...
 ```
 
@@ -65,7 +65,7 @@ The script will check if the combination `abbr_tax_name@tax_id@version` already 
 
 ```
 These taxa are probably already present in /Users/vinh/bionf/HaMStR/genome_dir:
-	filename.fa	HUMAN@9606@3
+	filename.faa	HUMAN@9606@3
 	filename1.fa	UNK12345678@12345678@1
 Please remove them from the mapping file or use different Name/ID/Version!
 ```
