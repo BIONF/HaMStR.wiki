@@ -10,6 +10,7 @@ In this wiki, you will find how to
 * Use the [standalone version](https://github.com/BIONF/HaMStR/wiki/Use-standalone-version) as well as the [central installed version](https://github.com/BIONF/HaMStR/wiki/Use-the-central-HaMSt-oneSeq)
 * [Add new taxa to HaMStR-oneSeq](https://github.com/BIONF/HaMStR/wiki/Add-new-taxa-to-HaMStR)
 * [Check the validity of your data](https://github.com/BIONF/HaMStR/wiki/Check-data-validity) for running *HaMStR-oneSeq*
+* [Merge outputs of several HaMStR-oneSeq run into one single output](https://github.com/BIONF/HaMStR/wiki/Merge-outputs)
 
 Besides, we provide also detailed information of the [input and output files](https://github.com/BIONF/HaMStR/wiki/Input-and-Output-Files), some [specific use-cases]() of *HaMStR-oneSeq* and a [FAQ](https://github.com/BIONF/HaMStR/wiki/FAQ) section.
 
