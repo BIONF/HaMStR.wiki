@@ -19,7 +19,7 @@ The usage of the central version of *HaMStR-oneSeq* is not much different than t
 - `-searchpath=/path/to/your/genome_dir`
 - `-blastpath=/path/to/your/blast_dir`
 - `-weightpath=/path/to/your/weight_dir`
-- `-output=/path/to/your/output_directory`
+- `-outpath=/path/to/your/output_directory`
 
 Otherwise, *HaMStR-oneSeq* will use the default directories, which are defined by the `pathconfig.txt` file the installed `h1s/bin/` folder.
 
