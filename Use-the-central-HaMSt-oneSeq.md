@@ -21,7 +21,7 @@ The usage of the central version of *HaMStR-oneSeq* is not much different than t
 - `-weightpath=/path/to/your/weight_dir`
 - `-outpath=/path/to/your/output_directory`
 
-Otherwise, *HaMStR-oneSeq* will use the default directories, which are defined by the `pathconfig.txt` file the installed `h1s/bin/` folder.
+Otherwise, *HaMStR-oneSeq* will use the default directories, which are defined by the `pathconfig.txt` file in the installed `h1s/bin/` folder.
 
 For example:
 ```
