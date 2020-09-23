@@ -18,6 +18,6 @@ If the option `--fasoff` is used, the last step ii skipped, and _h1s_ will creat
 
 # FAS score calculation
 
-In case `--fasoff` not set, _h1s_ will perform the FAS score calculation based on the `jobID.extended.fa` file. `hamstrFAS` function of the `greedyFAS` tool will be applied to compare the feature architecture of the seed protein against all other sequences in the `jobID.extended.fa`. The outputs of this step will be `jobID.phyloprofile`, `jobID_forward.domains` and `jobID_reverse.domains`. 
+In case `--fasoff` not set, _h1s_ will perform the FAS score calculation based on the `jobID.extended.fa` file. `hamstrFAS` function of the [FAS tool](https://github.com/BIONF/FAS) will be applied to compare the feature architecture of the seed protein against all other sequences in the `jobID.extended.fa`. The outputs of this step will be `jobID.phyloprofile`, `jobID_forward.domains` and `jobID_reverse.domains`. 
 
 Because `hamstrFAS` takes the first sequence from the `jobID.extended.fa` file as the seed protein, therefore if you encounter any strange FAS result, you can check if the `jobID.extended.fa` is as expected. 
