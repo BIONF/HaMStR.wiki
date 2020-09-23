@@ -15,7 +15,7 @@
 **[[Merge outputs]]**
 
 # Others
-**[[How-h1s-works]]**
+**[[How h1s works]]**
 
 **[[Use-cases]]**
 
