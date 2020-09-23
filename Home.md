@@ -12,6 +12,6 @@ In this wiki, you will find how to
 * [Check the validity of your data](https://github.com/BIONF/HaMStR/wiki/Check-data-validity) for running *HaMStR-oneSeq*
 * [Merge outputs](https://github.com/BIONF/HaMStR/wiki/Merge-outputs) of several HaMStR-oneSeq run into one single output
 
-Besides, we provide also detailed information of the [input and output files](https://github.com/BIONF/HaMStR/wiki/Input-and-Output-Files), some [specific use-cases]() of *HaMStR-oneSeq* and a [FAQ](https://github.com/BIONF/HaMStR/wiki/FAQ) section.
+Besides, we provide also a quick-and-dirty explanation of [how h1s works](https://github.com/BIONF/HaMStR/wiki/How-h1s-works), a detailed information of the [input and output files](https://github.com/BIONF/HaMStR/wiki/Input-and-Output-Files), some [specific use-cases]() of *HaMStR-oneSeq* and a [FAQ](https://github.com/BIONF/HaMStR/wiki/FAQ) section.
 
 If this wiki cannot help you with your issue, please contact us! We are very happy to hear from your ;)
