@@ -1,4 +1,4 @@
-### For a detailed and well-described of _h1s_ algorithm, please refer to h1s paper (in preparation). Here is just a quick & dirty explanation how h1s works.
+### For a detailed and well-described of _h1s_ algorithm, please refer to h1s paper (in preparation). Here is just a quick-&-dirty explanation how h1s works.
 
 ![Simple h1s workflow](https://github.com/BIONF/HaMStR/blob/gh-pages/www/hamstr.png)
 
